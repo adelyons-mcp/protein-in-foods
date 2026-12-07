@@ -1,0 +1,13 @@
+{
+  "name": "protein-in-foods",
+  "version": "1.0.0",
+  "description": "Protein and fiber grams in everyday foods, scaled to your serving, and top protein sources. Free, no sign-in. By Adelyons (Protein Only: Protein Tracker).",
+  "mcpServers": {
+    "proteinfoods": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/proteinfoods/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
